@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>portefolio</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tony MEZUI - Business Developer</title>
+    <style>
+        /* --- VARIABLES & RESET --- */
+        :root {
+            --bg-color: #0f172a; /* Bleu nuit très sombre (Tech) */
+            --text-main: #f8fafc; /* Blanc cassé */
+            --text-muted: #94a3b8; /* Gris clair */
+            --accent: #3b82f6; /* Bleu électrique SaaS */
+            --card-bg: #1e293b;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        a { text-decoration: none; }
+        
+        /* --- UTILITAIRES --- */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        /* --- SECTION 1 : HERO (Accueil) --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            animation: fadeIn 1.5s ease-out;
+        }
+        .hero-content {
+            max-width: 800px;
+        }
+        .hero-sur {
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .hero h1 {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        /* --- SECTION 2 : PROSPECTION --- */
+        .prospection {
+            padding: 100px 0;
+            background-color: #0b1120;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+        .stats-grid {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .stat-item h2 {
+            font-size: 4rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+        .stat-item p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+        .stat-desc {
+            text-align: center;
+            max-width: 700px;
+            margin: 50px auto 0;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        /* --- SECTION 3 : RELATION CLIENT --- */
+        .relation {
+            padding: 100px 0;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+            border-color: var(--accent);
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .card p {
+            color: var(--text-muted);
+        }
+
+        /* --- SECTION 4 : CLOSING --- */
+        .closing {
+            padding: 120px 0;
+            text-align: center;
+            background-color: #0b1120;
+        }
+        .closing h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .closing p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+        .contact-info {
+            margin-top: 40px;
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(59, 130, 246, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .stat-item h2 { font-size: 3rem; }
+            .closing h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="hero-sur">Tony MEZUI • Business Developer</span>
+            <h1>J'ai appris la vente en frappant aux portes.<br>Aujourd'hui, j'ouvre vos comptes stratégiques.</h1>
+            <p>Je me professionnalise en Mastère Ingénierie d'Affaires à Euridis, j'allie la résilience du terrain à la rigueur B2B. Disponible immédiatement en alternance (3 sem. / 1 sem.).</p>
+            <a href="#prospection" class="btn">↳ Découvrir ma méthode</a>
+        </div>
+    </section>
+
+    <section id="prospection" class="prospection">
+        <div class="container">
+            <h2 class="section-title">Le terrain : 20 % de conversion.</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h2 class="counter" data-target="50">0</h2>
+                    <p>Portes frappées</p>
+                </div>
+                <div class="stat-item">
+                    <h2 class="counter" data-target="10">0</h2>
+                    <p>Contrats signés</p>
+                </div>
+                <div class="stat-item">
+                    <h2>1</h2>
+                    <p>Semaine (Ouest-France)</p>
+                </div>
+            </div>
+            <p class="stat-desc">Prospection physique sur 4 secteurs géographiques. C'est ici que j'ai forgé ma méthode : cibler, briser la glace, traiter les objections à froid et finaliser la vente. Si je peux convaincre à une porte, je peux le faire au téléphone.</p>
+        </div>
+    </section>
+
+    <section class="relation">
+        <div class="container">
+            <h2 class="section-title">Fidéliser et Structurer : Sécuriser le revenu.</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 40px;">Acquérir un compte est une étape. Le pérenniser exige de la rigueur et de l'écoute.</p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Gestion de Comptes</h3>
+                    <p>Prise en charge d'un portefeuille de +5 clients GMS chez Dupont d'Isigny. Conduite de rendez-vous clients et soutien commercial (Crédit Agricole).</p>
+                </div>
+                <div class="card">
+                    <h3>Cycle de Vie & Rigueur</h3>
+                    <p>Pilotage de +20 références produits, incluant l'ouverture de dossiers complexes et la gestion millimétrée des réclamations.</p>
+                </div>
+                <div class="card">
+                    <h3>Maîtrise Opérationnelle</h3>
+                    <p>Utilisation quotidienne des outils de pilotage de la performance : ERP Copilote, CRM, tableaux de bord de reporting sur Excel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="closing">
+        <div class="container">
+            <h2>Prêt à accélérer votre cycle de vente ?</h2>
+            <p>Mon approche axée sur les résultats et la rigueur correspond à vos enjeux ? Discutons de votre stratégie commerciale et de ma disponibilité en alternance.</p>
+            <a href="mailto:votre-email@gmail.com" class="btn btn-pulse"> Planifier un échange de 15 minutes👇</a>
+            <div class="contact-info">
+                <p>Tony MEZUI •  mezuitonypascalcarissen@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        const speed = 40; // Vitesse de l'animation
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 30);
+                } else {
+                    counter.innerText = target + (target === 50 ? '+' : ''); // Ajoute un "+" à 50
+                }
+            });
+        };
+
+        // Déclenche l'animation uniquement quand la section est visible à l'écran
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.disconnect(); // Joue l'animation une seule fois
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelector('.prospection').querySelectorAll('.counter').forEach(counter => {
+            observer.observe(counter);
+        });
+    </script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
